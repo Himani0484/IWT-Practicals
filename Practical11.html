@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>forms</title>
+    <link rel="icon" type=""image/png" href="Blockchain.png">
+</head>
+<body>
+    <form action="/submit" method="post">
+        <label for="username">enter user name</label>
+        <input type="text" name="username"><br><br>
+
+        <label for="passkey">enter password</label>
+        <input for="password" name="passkey"><br><br>
+
+        <fieldset>
+            <legend>select gender</legend>
+        
+        male<input type="radio" name="gender">
+        female<input type="radio" name="gender">
+        transgender<input type="radio" name="gender">
+        </fieldset>
+        <select>
+            <optgroup label="left_section">
+            <option>Gurv Garg</option>
+            <option>sneha</option>
+            </optgroup>
+            <optgroup label="center_section">
+            <option>krish</option>
+            <option>helcy</option>
+            </optgroup>
+            <optgroup label="right_section">
+                <option>himani</option>
+                <option>hitesh</option>
+            </optgroup>
+        </select><br>
+        <textarea rows="5" cols="50" ;>user is allowed to write</textarea><br><br>
+        Age<input type="number">
+        <input type="hidden"></input><br>
+        <input type="file" name="file" id="profile pic" accept=".jpg,.jpeg,.png"><br><br>
+    </form>
+</body>
+</html>
