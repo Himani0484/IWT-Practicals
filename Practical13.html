@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Accessible College Student Portal</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #f2f6ff;
+      color: #222222;
+    }
+
+    header {
+      background-color: #1d4e89;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    nav {
+      background-color: #12345a;
+      padding: 12px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 12px;
+      padding: 8px;
+    }
+
+    nav a:hover {
+      background-color: #f4b400;
+      color: black;
+    }
+
+    section, aside {
+      background-color: white;
+      margin: 20px;
+      padding: 20px;
+      border-radius: 8px;
+    }
+
+    h2 {
+      color: #1d4e89;
+    }
+
+    label {
+      display: block;
+      font-weight: bold;
+      margin-top: 12px;
+    }
+
+    input, select, textarea {
+      width: 95%;
+      padding: 10px;
+      margin-top: 5px;
+      border: 1px solid #555555;
+    }
+
+    button {
+      background-color: #1d4e89;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      margin-top: 15px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #f4b400;
+      color: black;
+    }
+
+    /* Shows a clear outline when using the keyboard Tab key */
+    a:focus, input:focus, select:focus, textarea:focus, button:focus {
+      outline: 3px solid #f4b400;
+      outline-offset: 3px;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -1000px;
+    }
+
+    .skip-link:focus {
+      left: 10px;
+      top: 10px;
+      background-color: yellow;
+      color: black;
+      padding: 10px;
+    }
+
+    
+    .small-box {
+      display: inline-block;
+      vertical-align: top;         /* keeps the boxes in line */
+      min-width: 100px;
+      height: 40px;
+      line-height: 40px;
+      text-align: center;
+      margin-right: 10px;
+      background-color: #c8e6c9;
+    }
+    .small-box:empty {
+      background-color: #ffcdd2;
+      border: 2px dashed red;
+    }
+
+    /* ===== 11. Target ===== */
+    .message {
+      padding: 10px;
+      border: 1px solid #999;
+      margin-top: 10px;
+    }
+    .message:target {
+      background-color: #fff3b0;
+      border: 3px solid orange;
+    }
+
+    footer {
+      background-color: #1d4e89;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Skip link helps keyboard users move directly to main content -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header>
+    <h1>College Student Portal</h1>
+    <p>Welcome to the student information portal</p>
+  </header>
+
+  <!-- Navigation can be used with keyboard Tab key -->
+  <nav aria-label="Main Navigation">
+    <a href="#home">Home</a>
+    <a href="#courses">Courses</a>
+    <a href="#notices">Notices</a>
+    <a href="#feedback">Feedback</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <main id="main-content">
+
+    <section id="home">
+      <h2>Student Dashboard</h2>
+
+      
+      <img src="college-image.jpeg"
+           alt="Students studying in the college library"
+           width="300">
+
+      <p>
+        Use this portal to view your courses, college notices,
+        and submit feedback.
+      </p>
+
+      <button type="button">View Profile</button>
+      <button type="button">Check Results</button>
+    </section>
+
+    <section id="courses">
+      <h2>My Courses</h2>
+
+      <article>
+        <h3>Web Development</h3>
+        <p>Learn HTML, CSS, JavaScript, and website design.</p>
+      </article>
+
+      <article>
+        <h3>Programming in C</h3>
+        <p>Learn basic programming concepts and C language.</p>
+      </article>
+    </section>
+
+    <section id="notices">
+      <h2>Latest Notices</h2>
+
+      <ul>
+        <li>Mid-semester exams start on 15 November.</li>
+        <li>Submit assignments before Friday.</li>
+        <li>College fest registration is now open.</li>
+      </ul>
+    </section>
+
+    <aside>
+      <h2>Important Information</h2>
+      <p>
+        For help with the portal, contact the college support team.
+      </p>
+    </aside>
+
+    <section id="feedback">
+      <h2>Student Feedback Form</h2>
+
+      <!-- aria-live reads the success message for screen-reader users -->
+      <p id="message" class="message" aria-live="polite">
+        Please complete all required fields.
+      </p>
+
+      <form onsubmit="showMessage(event)">
+
+        <fieldset>
+          <legend>Feedback Details</legend>
+
+          <label for="name">Student Name:</label>
+          <input type="text" id="name" name="name"
+                 placeholder="Enter your name" required>
+
+          <label for="email">Email Address:</label>
+          <input type="email" id="email" name="email"
+                 placeholder="Enter your email" required>
+
+          <label for="feedback-type">Feedback Type:</label>
+          <select id="feedback-type" name="feedback-type" required>
+            <option value="">Select feedback type</option>
+            <option value="course">Course Feedback</option>
+            <option value="faculty">Faculty Feedback</option>
+            <option value="portal">Portal Feedback</option>
+          </select>
+          <section>
+    <h2>11. :target</h2>
+    <p>Try it: click a link to highlight the matching box.</p>
+    <a href="#box1">Show Box 1</a> |
+    <a href="#box2">Show Box 2</a>
+    <div class="message" id="box1">This is Box 1.</div>
+    <div class="message" id="box2">This is Box 2.</div>
+  </section>
+
+          <label for="feedback-text">Your Feedback:</label>
+          <textarea id="feedback-text" name="feedback-text"
+                    rows="5"
+                    placeholder="Write your feedback here"
+                    required></textarea>
+
+          <button type="submit">Submit Feedback</button>
+          <button type="reset">Clear Form</button>
+        </fieldset>
+
+
+      </form>
+    </section>
+
+  </main>
+
+  <footer id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: studentportal@college.com</p>
+    <p>Phone: 1234567890</p>
+    <p>© 2026 College Student Portal</p>
+  </footer>
+
+</body>
+</html>
