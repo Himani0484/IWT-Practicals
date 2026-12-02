@@ -1,0 +1,18 @@
+h1{ 
+        font-family: Arial,sans-serif,"Times New Roman";
+    }
+    h1:hover
+    {
+        font-family: Georgia, "Times New Roman", Times, serif;
+        background-color: rgb(67, 83, 78);
+        border: 5px solid rgb(107, 147, 45);
+    }
+    body{
+    background-color: pink;
+    background-image: url('WhatsApp\ Image\ 2026-09-03\ at\ 01.32.05.jpeg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: purple;
+    }
