@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My First Webpage</title>
+
+  <!-- External CSS: connects this page to styles.css -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Internal CSS: written inside the HTML file -->
+  <style>
+    /* Class selector: selects elements with class="highlight" */
+    .highlight {
+      color: darkgreen;
+      background-color: lightgreen;
+      padding: 5px;
+    }
+
+    /* Element selector: styles every paragraph */
+    p {
+      line-height: 1.6;
+    }
+  </style>
+</head>
+<body>
+  <h1>My First Styled Webpage</h1>
+
+  <p>CSS makes webpages look nice.</p>
+
+  <p>
+    This word is
+    <span class="highlight">highlighted</span>
+    using internal CSS.
+  </p>
+
+  <!-- Inline CSS: written directly on this element -->
+  <p style="color: orange; font-weight: bold;">
+    This paragraph uses inline CSS.
+  </p>
+
+  <h2>What I am learning</h2>
+  <ul>
+    <li>Selectors, like <code>p</code> and <code>.highlight</code></li>
+    <li>Colors, like <code>darkgreen</code> and <code>#333333</code></li>
+    <li>Units, like <code>px</code> and <code>rem</code></li>
+    <li>Text styles, like bold text and different fonts</li>
+  </ul>
+</body>
+</html>
