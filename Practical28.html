@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Profile</title>
+
+  <style>
+    /* Element selector: styles every paragraph */
+    p {
+      color: #333;
+    }
+
+    /* Class selector: styles elements with class="card" */
+    .card {
+      background-color: white;
+      padding: 20px;
+      border-radius: 10px;
+    }
+
+    /* ID selector: styles the element with id="name" */
+    #name {
+      color: green;
+    }
+
+    /* Attribute selector: styles links that have a target attribute */
+    a[target] {
+      color: purple;
+    }
+
+    /* Combined selector: styles paragraphs inside the card */
+    .card p {
+      line-height: 1.5;
+    }
+
+    /* Specificity: #name is more specific than h1,
+       so the name stays green instead of turning orange. */
+    h1 {
+      color: orange;
+    }
+
+    /* Inheritance: text color and font are passed to child elements */
+    body {
+      background-color: #eef3fb;
+      color: #333;
+      font-family: Arial, sans-serif;
+      margin: 30px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="card">
+    <h1 id="name">Aarav Sharma</h1>
+
+    <p>Grade: 9</p>
+    <p>Favorite subject: Science</p>
+    <p>I enjoy reading, drawing, and learning new things.</p>
+
+    <a href="https://example.com" target="_blank">My favorite website</a>
+  </div>
+</body>
+</html>
