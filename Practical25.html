@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>College Student Portal</title>
+
+  <style>
+    body {
+      font-family: Arial;
+      margin: 0;
+      background-color: #f2f6ff;
+    }
+
+    header {
+      background-color: #214a8a;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    nav {
+      background-color: #163563;
+      text-align: center;
+      padding: 12px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 15px;
+    }
+
+    nav a:hover {
+      color: yellow;
+    }
+
+    section {
+      background-color: white;
+      margin: 20px;
+      padding: 20px;
+      border-radius: 10px;
+    }
+
+    h2 {
+      color: #214a8a;
+    }
+
+    button {
+      background-color: #214a8a;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      margin: 5px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #f39c12;
+    }
+
+    input, select, textarea {
+      width: 95%;
+      padding: 10px;
+      margin-top: 5px;
+      margin-bottom: 12px;
+    }
+
+    .message {
+      background-color: #d4edda;
+      color: #155724;
+      padding: 12px;
+      border-radius: 5px;
+    }
+
+    footer {
+      background-color: #214a8a;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>College Student Portal</h1>
+    <p>Welcome, Student!</p>
+  </header>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#courses">Courses</a>
+    <a href="#notice">Notices</a>
+    <a href="#feedback">Feedback</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="home">
+    <h2>Student Dashboard</h2>
+    <p>Use this portal to check your courses, notices, and submit feedback.</p>
+
+    <button>View Profile</button>
+    <button>Check Results</button>
+    <button>Download Timetable</button>
+  </section>
+
+   <section id="courses">
+    <h2>My Courses</h2>
+
+    <ul>
+      <li>Web Development</li>
+      <li>Programming in C</li>
+      <li>Mathematics</li>
+      <li>Computer Fundamentals</li>
+    </ul>
+
+    <button>View Course Details</button>
+  </section>
+
+  <section id="notice">
+    <h2>Latest Notices</h2>
+
+    <p><b>Notice 1:</b> Mid-semester exams will start from 15 November.</p>
+    <p><b>Notice 2:</b> Submit your assignment before Friday.</p>
+    <p><b>Notice 3:</b> College fest registration is now open.</p>
+  </section>
+
+  <section id="feedback">
+    <h2>Student Feedback Form</h2>
+
+    <p id="message" class="message">
+      Please fill in the form below to send your feedback.
+    </p>
+
+    <form onsubmit="showMessage()">
+      <label>Student Name:</label>
+      <input type="text" placeholder="Enter your name" required>
+
+      <label>Email:</label>
+      <input type="email" placeholder="Enter your email" required>
+
+      <label>Select Feedback Type:</label>
+      <select required>
+        <option value="">Select feedback type</option>
+        <option>Course Feedback</option>
+        <option>Faculty Feedback</option>
+        <option>Portal Feedback</option>
+      </select>
+<br>
+      <label>Your Feedback:</label>
+      <textarea rows="5" placeholder="Write your feedback here" required></textarea>
+
+      <button type="submit">Submit Feedback</button>
+      <button type="reset">Clear Form</button>
+    </form>
+  </section>
+
+   <section id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: studentportal@college.com</p>
+    <p>Phone: 1234567890</p>
+  </section>
+
+  <footer>
+    <p>© 2026 College Student Portal | All Rights Reserved</p>
+  </footer>
+</body>
+</html>
