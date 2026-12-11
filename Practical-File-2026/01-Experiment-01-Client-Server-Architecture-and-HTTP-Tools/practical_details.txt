@@ -1,0 +1,5 @@
+Experiment 01
+
+Aim: Explain Client-Server Architecture and observe HTTP requests and responses using Browser Developer Tools.
+
+The supplied practical discusses the client-server request-response cycle and provides steps for inspecting HTTP methods, URLs, headers, status codes, responses, and timing in the browser Network panel. The source PDF did not include a program listing; experiment.html is a small sample page for the Network panel exercise.
